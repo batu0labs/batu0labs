@@ -1,9 +1,3 @@
-<p align="center">
-  <img src="github-banner.png" alt="GitHub Banner">
-</p>
-
-
-
 # Hello! I'm [Batuhan], a tech enthusiast, innovator, and lifelong learner. I write code with a vision to make the world a better place.
 
  Focused on
