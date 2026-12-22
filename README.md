@@ -1,12 +1,6 @@
-# Hello! I'm [Batuhan], a tech enthusiast, innovator, and lifelong learner. I write code with a vision to make the world a better place.
+Hi, I'm Batuhan 👋
 
- Focused on
-
-- Full Stack Development
-- AI & Automation
-- Cyber Security Operations
-- System Design
-
+focused on AI engineering and full stack development.
 
 ![](https://komarev.com/ghpvc/?username=batu0labs)
 
@@ -14,12 +8,12 @@
 
 ### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,js,ts,py,html,css,solidity" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,js,ts,py" />
 </p>
 
 ### Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,threejs" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,threejs" />
 </p>
 
 ### Backend
@@ -34,7 +28,7 @@
 
 ### DevOps & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,git,linux,ubuntu,mint,kali,selenium,figma,netlify,notion,obsidian" />
+  <img src="https://skillicons.dev/icons?i=docker,git,vite,linux,ubuntu,mint,kali,selenium,figma,netlify,notion,obsidian" />
 </p>
 
 ### Web3
