@@ -9,41 +9,24 @@ Building scalable web architectures, intelligent automation tools, and secure sy
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A192F?style=for-the-badge&logo=linkedin&logoColor=00D2FF)](https://www.linkedin.com/in/batuhan-orhan-b4677321b/)
 [![Email](https://img.shields.io/badge/Email-0A192F?style=for-the-badge&logo=gmail&logoColor=00D2FF)](mailto:batuhan00rhan@gmail.com)
 
+</div>
+
 ![](https://komarev.com/ghpvc/?username=batu0labs)
 
-## 🛠️ Tech Stack
+---
 
-### Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,js,ts,py" />
-</p>
+### 🛠️ Tech Stack
 
-### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,threejs" />
-</p>
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | ![Languages](https://skillicons.dev/icons?i=c,cpp,cs,js,ts,py,html,css,solidity&theme=dark) |
+| **Frontend** | ![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,threejs&theme=dark) |
+| **Backend & DB** | ![Backend](https://skillicons.dev/icons?i=nodejs,express,dotnet,mysql&theme=dark) |
+| **AI / ML** | ![AI/ML](https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&theme=dark) |
+| **DevOps & Security** | ![DevOps](https://skillicons.dev/icons?i=docker,git,linux,ubuntu,mint,kali,selenium&theme=dark) |
+| **Tools & Web3** | ![Tools](https://skillicons.dev/icons?i=figma,netlify,notion,obsidian,ipfs&theme=dark) |
 
-### Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,mysql" />
-</p>
-
-### AI / Machine Learning
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv" />
-</p>
-
-### DevOps & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,git,vite,linux,ubuntu,mint,kali,selenium,figma,netlify,notion,obsidian" />
-</p>
-
-### Web3
-<p>
-  <img src="https://skillicons.dev/icons?i=solidity,ipfs" />
-</p>
-
-# 
+---
 
 
 <p align="center">
