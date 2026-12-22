@@ -9,9 +9,19 @@ Building scalable web architectures, intelligent automation tools, and secure sy
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A192F?style=for-the-badge&logo=linkedin&logoColor=00D2FF)](https://www.linkedin.com/in/batuhan-orhan-b4677321b/)
 [![Email](https://img.shields.io/badge/Email-0A192F?style=for-the-badge&logo=gmail&logoColor=00D2FF)](mailto:batuhan00rhan@gmail.com)
 
+![Profile Views](https://komarev.com/ghpvc/?username=batu0labs&color=0077b6&style=for-the-badge)
+
 </div>
 
-![](https://komarev.com/ghpvc/?username=batu0labs)
+---
+
+### 👋 About
+
+I specialize in designing and shipping end-to-end software solutions—combining modern full-stack engineering with practical AI integrations and security-first system architecture. Focused on rapid MVP delivery, clean code, and solving real-world operational problems.
+
+- **Currently building:** Custom web & AI integration solutions and security automation workflows.
+- **Core focus:** Scalable backends, LLM-powered tooling, and resilient system design.
+- **Open to:** Technical roles, engineering collaborations, and select consulting projects.
 
 ---
 
