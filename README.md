@@ -1,6 +1,13 @@
-Hi, I'm Batuhan 👋
+<div align="center">
 
-focused on AI engineering and full stack development.
+# Batuhan | Software Developer
+
+**Full-Stack Development • AI & Automation • Cybersecurity Operations • System Design**
+
+Building scalable web architectures, intelligent automation tools, and secure systems.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A192F?style=for-the-badge&logo=linkedin&logoColor=00D2FF)](https://www.linkedin.com/in/batuhan-orhan-b4677321b/)
+[![Email](https://img.shields.io/badge/Email-0A192F?style=for-the-badge&logo=gmail&logoColor=00D2FF)](mailto:batuhan00rhan@gmail.com)
 
 ![](https://komarev.com/ghpvc/?username=batu0labs)
 
